@@ -1,0 +1,23 @@
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Auth — NEVER commit
+cookies.txt
+*.cookies.txt
+
+# Output files
+*.csv
+*.xlsx
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
